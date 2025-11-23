@@ -14,4 +14,8 @@ Sprint
 3. https://youtu.be/_NmDz79CcUI
 4. https://youtu.be/AP9QrXj7TNY
 5. https://www.youtube.com/watch?v=H_jLPJ3AR14
-6.
+6. $\quad$  
+    $6.1$ Video for Software Development  
+    https://www.youtube.com/watch?v=s80ZxrQe8V8  
+    $6.2$ Video for Software Demonstration  
+    https://youtu.be/a-3ikL7VaDI
